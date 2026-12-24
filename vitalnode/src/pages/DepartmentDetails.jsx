@@ -1,6 +1,7 @@
 import { useParams, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import Navbar from '../components/Navbar';
+import Seo from '../components/Seo';
 import Footer from '../components/Footer';
 import { departmentDetails } from '../data/departmentDetails';
 
@@ -17,6 +18,12 @@ const DepartmentDetails = () => {
     if (!department) {
         return (
             <div className="app-container bg-bg-soft pt-24">
+                <Seo
+                    title="Department Not Found | VitalNode"
+                    description="The requested medical department could not be found on VitalNode."
+                    path={`/departments/${id}`}
+                    noIndex
+                />
                 <Navbar />
                 <main className="content-area flex items-center justify-center flex-col">
                     <h2 className="text-3xl font-bold text-text-dark mb-4">Department Not Found</h2>
@@ -34,6 +41,11 @@ const DepartmentDetails = () => {
 
     return (
         <div className="app-container bg-bg-soft pt-24">
+            <Seo
+                title={`Online ${department.title} Consultation & Specialists | VitalNode`}
+                description={`${department.description} Book an online ${department.title} video consultation on VitalNode.`}
+                path={`/departments/${id}`}
+            />
             <Navbar />
             
             <main className="content-area max-w-5xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-12 animate-fadeIn">

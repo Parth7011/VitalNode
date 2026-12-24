@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import Navbar from '../components/Navbar';
+import Seo from '../components/Seo';
 import Footer from '../components/Footer';
 import DoctorCard from '../components/doctors/DoctorCard';
 import DoctorSidePanel from '../components/doctors/DoctorSidePanel';
@@ -44,6 +45,11 @@ const Doctors = () => {
 
     return (
         <div className="app-container bg-bg-soft">
+            <Seo
+                title="Find Certified Doctors Online | Book Video Consultation — VitalNode"
+                description="Browse verified doctors across Cardiology, Dermatology, Pediatrics, Gynecology, Neurology, and General Medicine. Filter by specialty and book instant online or in-person appointments."
+                path="/doctors"
+            />
             <Navbar />
             <main className="content-area pt-24 pb-20">
 

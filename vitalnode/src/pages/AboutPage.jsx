@@ -1,11 +1,17 @@
 import { Link } from 'react-router-dom';
 import Navbar from '../components/Navbar';
+import Seo from '../components/Seo';
 import Footer from '../components/Footer';
 
 // AboutPage component displays the mission, vision, and features of the VitalNode platform
 const AboutPage = () => {
     return (
         <div className="app-container bg-bg-soft">
+            <Seo
+                title="About VitalNode — Digital Healthcare & Telemedicine Platform"
+                description="Learn how VitalNode connects patients with certified medical specialists through secure WebRTC video consultations, instant digital prescriptions, and live treatment tracking."
+                path="/about"
+            />
             <Navbar />
             <main className="content-area pt-28 pb-16">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-24">

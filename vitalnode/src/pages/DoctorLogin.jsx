@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { useNotification } from '../context/NotificationContext';
 import AuthLayout from '../components/auth/AuthLayout';
+import Seo from '../components/Seo';
 
 // Hidden Doctor Login page — accessible only via /doctor-login
 const DoctorLogin = () => {
@@ -38,10 +39,12 @@ const DoctorLogin = () => {
     };
 
     return (
-        <AuthLayout
-            title="Doctor Portal"
-            subtitle="Sign in to access your doctor dashboard"
-        >
+        <>
+            <Seo title="Doctor Portal | VitalNode" path="/doctor-login" noIndex />
+            <AuthLayout
+                title="Doctor Portal"
+                subtitle="Sign in to access your doctor dashboard"
+            >
             <form onSubmit={handleSubmit} className="space-y-8">
                 <div className="inline-flex items-center gap-2 px-4 py-2 bg-blue-50 text-blue-700 rounded-lg text-xs font-bold uppercase tracking-wider border border-blue-100">
                     <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
@@ -98,6 +101,7 @@ const DoctorLogin = () => {
                 </button>
             </form>
         </AuthLayout>
+        </>
     );
 };
 

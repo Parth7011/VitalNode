@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
+import Seo from '../components/Seo';
 
 /**
  * AdminLogin — Secret admin-only login page at /admin-login.
@@ -32,6 +33,7 @@ const AdminLogin = () => {
 
     return (
         <div className="min-h-screen bg-bg-soft flex items-center justify-center px-4 py-24 relative overflow-hidden">
+            <Seo title="Admin Portal | VitalNode" path="/admin-login" noIndex />
             {/* Background decorations matching site style */}
             <div className="absolute top-0 right-0 w-[500px] h-[500px] rounded-full blur-[120px] opacity-20 bg-primary-green -translate-y-1/3 translate-x-1/3 pointer-events-none" />
             <div className="absolute bottom-0 left-0 w-[400px] h-[400px] rounded-full blur-[100px] opacity-10 bg-secondary-green translate-y-1/3 -translate-x-1/3 pointer-events-none" />

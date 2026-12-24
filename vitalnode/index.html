@@ -2,10 +2,81 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>vitalnode</title>
+    <title>VitalNode — Online Doctor Consultation &amp; Telemedicine Platform</title>
+    <meta
+      name="description"
+      content="Consult certified doctors online via secure HD video calls on VitalNode. Book appointments across Cardiology, Dermatology, Pediatrics, Gynecology, Neurology &amp; General Medicine, get digital prescriptions, and track treatments."
+    />
+    <meta
+      name="keywords"
+      content="VitalNode, online doctor consultation, telemedicine platform, video consultation doctor, book doctor appointment online, digital prescription, online healthcare"
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://vital-node.vercel.app/" />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="VitalNode" />
+    <meta property="og:title" content="VitalNode — Online Doctor Consultation &amp; Telemedicine Platform" />
+    <meta
+      property="og:description"
+      content="Connect with certified doctors via secure HD video calls, get digital prescriptions, and manage your treatments online with VitalNode."
+    />
+    <meta property="og:url" content="https://vital-node.vercel.app/" />
+    <meta property="og:image" content="https://vital-node.vercel.app/web-app-manifest-512x512.png" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="VitalNode — Online Doctor Consultation &amp; Telemedicine Platform" />
+    <meta
+      name="twitter:description"
+      content="Connect with certified doctors via secure HD video calls, get digital prescriptions, and manage your treatments online with VitalNode."
+    />
+    <meta name="twitter:image" content="https://vital-node.vercel.app/web-app-manifest-512x512.png" />
+
+    <!-- Icons & Manifest -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
     <meta name="google-site-verification" content="dtKPo23298ZoLa6sFdaLge4pDacswhIdTG7DO41Ab2I" />
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "VitalNode",
+            "alternateName": "VitalNode Telemedicine",
+            "url": "https://vital-node.vercel.app/",
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": "https://vital-node.vercel.app/doctors?search={search_term_string}",
+              "query-input": "required name=search_term_string"
+            }
+          },
+          {
+            "@type": "MedicalOrganization",
+            "name": "VitalNode",
+            "url": "https://vital-node.vercel.app/",
+            "logo": "https://vital-node.vercel.app/web-app-manifest-512x512.png",
+            "description": "Online doctor consultation and telemedicine platform offering secure video consultations, digital prescriptions, and specialist care.",
+            "medicalSpecialty": [
+              "GeneralPractice",
+              "Cardiology",
+              "Dermatology",
+              "Pediatrics",
+              "Gynecology",
+              "Neurology"
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>

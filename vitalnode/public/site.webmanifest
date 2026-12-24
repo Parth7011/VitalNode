@@ -1,6 +1,6 @@
 {
-  "name": "MyWebSite",
-  "short_name": "MySite",
+  "name": "VitalNode — Online Doctor Consultation Platform",
+  "short_name": "VitalNode",
   "icons": [
     {
       "src": "/web-app-manifest-192x192.png",

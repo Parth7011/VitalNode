@@ -1,0 +1,23 @@
+# Replace https://vitalnode.com with your actual production frontend domain
+User-agent: *
+Allow: /
+
+# Disallow authentication, private dashboards, consultation rooms, and API routes
+Disallow: /login
+Disallow: /signup
+Disallow: /admin-login
+Disallow: /doctor-login
+Disallow: /profile-setup
+Disallow: /dashboard
+Disallow: /prescription
+Disallow: /my-treatments
+Disallow: /book-appointment
+Disallow: /appointments
+Disallow: /consultation/
+Disallow: /doctor-dashboard
+Disallow: /doctor-consultation/
+Disallow: /doctor-prescriptions
+Disallow: /admin-dashboard
+Disallow: /api/
+
+Sitemap: https://vitalnode.com/sitemap.xml

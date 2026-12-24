@@ -1,4 +1,3 @@
-# Replace https://vitalnode.com with your actual production frontend domain
 User-agent: *
 Allow: /
 
@@ -20,4 +19,4 @@ Disallow: /doctor-prescriptions
 Disallow: /admin-dashboard
 Disallow: /api/
 
-Sitemap: https://vitalnode.com/sitemap.xml
+Sitemap: https://vital-node.vercel.app/sitemap.xml
